@@ -4,18 +4,20 @@
 
 [Chinese overview](../README.md) · [Offline performance](../index.html) · [Shot list](shots.csv) · [Reusable skill](../skills/compose-web-mv/SKILL.md)
 
-*Cosmic Score* grew out of questions about perception, particles and life that I had been exploring for a long time. Several months before this visual revision, I completed the first interactive web edition. It brought together the song, scenes that unfolded with the lyrics, and six sections of writing about the science behind the work.
+> They are alive, each in their own way.<br>
+> Each has a language, each a world.
 
-> They are alive, and we are among them.
-> We share one universe, yet each of us inhabits a world of our own.
+**Everything is alive in its own way, from the smallest particles to entire galaxies.** This is the idea I set out to explore in *Cosmic Score*.
 
-My starting point was a flower. A bee and I can look at it and see two different worlds. When we describe the universe, how much are we describing the senses through which we know it?
+Quarks keep one another company in the smallest of spaces. A muon spends its brief life in a single stroke that spans earth and sky. Deep in nebulae, generations of stars are born, burn and die. Over billions of years, galaxies draw together, pass through one another and merge. Each life unfolds in its own time.
 
-I wrote *Cosmic Score* to explore that question. In the song, a photon is a wandering poet carrying news from the distant past. An electron is a nomad setting out from its atomic cloud. A muon is a swordsman whose life lasts barely an instant. I imagined what it might mean for each of them to be alive. The words “and we are among them” give humanity a place in that story as one kind of being among many.
+How far apart are the atomic and the cosmic? Sometimes they fit inside a single beam of starlight. In the song, an electron drops to a lower energy level and sings its energy into light. A photon carries the warmth of a star into the distance. A transition within an atom becomes a journey across the cosmos.
 
-That is why I imagined the particle detector as a bridge we can cross in both directions. We learn to read the faint traces particles leave. In turn, those particles enter our lives and help reveal illness deep inside the body. In the final scene, the two ends of the bridge meet and write a single brushstroke together.
+Even at the same scale, many worlds can unfold in one place. Ultraviolet patterns on petals trace a route for a bee. Echoes give shape to mountains in a bat’s night. Particles have languages of their own, too. Ionization leaves tracks. A crystal answers with a flash. A detector becomes a bridge between worlds.
 
-The full Chinese text from the first edition remains available under “原作详释” in the player.
+The Chinese title gives the universe the names of all its inhabitants. Together, they write its poem. In the closing scene, black and white traces follow the two loops of an infinity sign. On the word 共, “together,” they meet and become a single brush.
+
+**Origins**　This work grew out of my long-standing reflections on life, perception and the universe. Several months before this visual revision, I completed the first interactive web edition, bringing together the song, interactive imagery and six sections of science writing. The complete original Chinese text remains available under “原作详释” in the player.
 
 ![A shared event observed through different senses](thunder.jpg)
 
