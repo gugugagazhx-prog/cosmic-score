@@ -1,9 +1,19 @@
 # Cosmic Score · 宇宙以万族为名
 
-**周浩轩** · Lyrics, concept, visual direction and iterative design decisions  
+**An original work of science communication by 周浩轩**
+
 [Chinese overview](../README.md) · [Offline performance](../index.html) · [Shot list](shots.csv) · [Reusable skill](../skills/compose-web-mv/SKILL.md)
 
-What if a detector were a new sense? This 254.64-second browser performance follows an original Chinese lyric from differences in animal perception to the signals left by particles. It was designed for a research institute’s New Year celebration.
+> They are alive, and we are among them.
+> We share one universe, yet each of us inhabits a world of our own.
+
+For a long time, I kept coming back to the same flower. A bee and I can look at it and see two different worlds. When we describe the universe, how much are we describing the senses through which we know it?
+
+I wrote *Cosmic Score* to explore that question. In the song, a photon is a wandering poet carrying news from the distant past. An electron is a nomad setting out from its atomic cloud. A muon is a swordsman whose life lasts barely an instant. I imagined what it might mean for each of them to be alive. The words “and we are among them” give humanity a place in that story as one kind of being among many.
+
+That is why I imagined the particle detector as a bridge we can cross in both directions. We learn to read the faint traces particles leave. In turn, those particles enter our lives and help reveal illness deep inside the body. In the final scene, the two ends of the bridge meet and write a single brushstroke together.
+
+I completed the first interactive web edition several months before this visual reworking. It already brought together the song, interactive scenes and six sections of writing about the science and ideas behind the piece. The original Chinese text remains available under “原作详释” in the player.
 
 ![A shared event observed through different senses](thunder.jpg)
 
@@ -15,7 +25,7 @@ At 04:07.22 the word 共, meaning “together”, brings two ink paths to their 
 
 ### What I contributed
 
-I wrote the lyrics, directed the correspondence between words and motion, chose the visual metaphors and evaluated successive revisions. Codex assisted with implementation, procedural modeling and testing. The recording carries an AI-generated content notice. The imagery is artistic interpretation, not experimental data.
+I wrote the lyrics and accompanying science essays, created the original interactive website, and directed the storyboards and visual revisions for this edition. Codex assisted with programming, procedural modeling and testing for the reworked edition. The recording carries an AI-generated content notice. The imagery is an artistic interpretation of physical processes.
 
 ### Review the work
 
