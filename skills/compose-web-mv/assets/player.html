@@ -15,7 +15,7 @@ function paint(){
  const t=Math.min(score.duration,audio.currentTime),q=score.shots.findLast(v=>v.start<=t);
  c.save();c.fillStyle='#020812';c.fillRect(0,0,1600,900);
  draw(c,{t,q,u:(t-q.start)/(q.end-q.start),since:key=>t-(q.marks?.[key]??Infinity)});
- c.restore();c.save();c.textAlign='center';c.font='48px serif';c.fillStyle='#fff6db';c.shadowColor='black';c.shadowBlur=10;c.fillText(q.lyric,800,808,1420);c.restore();bar.value=t;
+ c.restore();c.save();c.textAlign='center';c.font='48px SimSun, "Songti SC", "Noto Serif CJK SC", "Microsoft YaHei", serif';c.fillStyle='#fff6db';c.shadowColor='black';c.shadowBlur=10;c.fillText(q.lyric,800,808,1420);c.restore();bar.value=t;
 }
 function tick(){cancelAnimationFrame(raf);paint();if(!audio.paused&&!audio.ended)raf=requestAnimationFrame(tick)}
 function wake(){controls.classList.remove('hide');clearTimeout(timeout);if(!audio.paused)timeout=setTimeout(()=>controls.classList.add('hide'),2000)}
