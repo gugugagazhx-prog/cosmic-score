@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030b15">
+<title>宇宙以万族为名 · @@EDITION@@</title>
+<style>/*STYLE*/</style>
+</head>
+<body class="home @@TYPE@@">
+<svg class="library" aria-hidden="true"><defs>
+<symbol viewBox="0 0 24 24" id="p-play"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-pause"><path stroke-width="4" stroke-linecap="butt" d="M7 3V21M17 3V21"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-list"><path d="M9 5H22M9 12H22M9 19H22M3 5H4M3 12H4M3 19H4"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-sound"><path d="M12 3L5 9H2V15H5L12 21ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-mute"><path d="M12 3L5 9H2V15H5L12 21ZM16 9L22 15M22 9L16 15"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-full"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M3 15V21H9"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-exit"><path d="M3 9H9V3M15 3V9H21M21 15H15V21M3 15H9V21"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-back"><path d="M20 12H4M11 5L4 12L11 19"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-close"><path d="M5 5L19 19M5 19L19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-skip"><path d="M6 4L15 12L6 20M19 4V20"/></symbol>
+<symbol viewBox="0 0 24 24" id="p-cc"><rect x="1" y="4" rx="3" width="22" height="16"/><path d="M10 9Q5 7 5 12T10 15M19 9Q14 7 14 12T19 15"/></symbol>
+<symbol viewBox="0 0 48 28" id="p-mark"><path d="M24 14C13 -2 3 0 3 14C3 29 16 27 24 14S45 -1 45 14C45 27 36 31 24 14Z" stroke-width="2.25"/><path d="M6 11Q11 0 24 14T42 17" stroke-width="1.25"/><circle cx="24" cy="14" r="2.6" fill="currentColor"/></symbol>
+</defs></svg>
+<main id="stage">
+ <canvas id="cosmos" aria-label="随音乐实时演化的画面。在感知段落可拖动切换视角。"></canvas>
+ <div id="shadow"></div>
+ <header class="controls">
+  <div class="signature"><svg><use href="#p-mark"/></svg>@@EDITION@@</div>
+  <button id="back" aria-label="返回封面"><svg><use href="#p-back"/></svg><span>返回封面</span></button>
+  <div id="nav">
+   <button id="writeNow" title="执笔 · 在画面上挥毫">执笔</button>
+   <button id="chap" title="乐章导览 (L)"><svg><use href="#p-list"/></svg>乐章导览</button>
+   <button id="more">创作阐释</button>
+   <button id="fs" aria-label="全屏" title="全屏 (F)"><svg><use href="#p-full"/></svg></button>
+  </div>
+ </header>
+ <section id="hero">
+  <div class="kicker"><b></b>微 观 粒 子 的 生 命 史 诗</div>
+  <h1>宇宙以万族为名</h1>
+  <p>万族语不同，一桥两界通。<br>各界虽有别，同在一宇中。</p>
+  <div class="cta">
+   <button id="start"><svg><use href="#p-play"/></svg>@@PLAY@@</button>
+   <button id="present">@@PRESENT@@<svg><use href="#p-full"/></svg></button>
+  </div>
+ </section>
+ <div id="studioUI" hidden><button id="quitStudio"><svg><use href="#p-back"/></svg>返回</button><span>执 笔</span><button id="erase">重写</button><p id="firstStroke">在纸上落一笔，抬笔看万物生长</p></div>
+ <div id="cueName"></div>
+ <div id="verse"><span id="line"></span><div id="later"></div></div>
+ <footer class="controls">
+  <div id="quick" aria-label="直达乐章"></div>
+  <div id="player">
+   <div id="track"><input type="range" id="rail" step=".01" min="0" value="0" aria-label="歌曲进度"><div id="ticks"></div><output id="peek"></output></div>
+   <div id="bar">
+    <button id="play" aria-label="播放" title="播放或暂停"><svg><use href="#p-play"/></svg></button>
+    <div id="clock"></div>
+    <button id="mute" title="静音 (M)" aria-label="静音"><svg><use href="#p-sound"/></svg></button>
+    <input type="range" min="0" max="1" value=".93" step=".01" id="vol" aria-label="音量">
+    <span id="chapter"></span>
+    <button id="mode">上台模式</button>
+    <button id="cc" aria-pressed="true" title="歌词 (C)" aria-label="显示歌词"><svg><use href="#p-cc"/></svg></button>
+    <button id="prev" aria-label="上一章" title="上一章"><svg><use href="#p-skip"/></svg></button>
+    <button id="next" aria-label="下一章" title="下一章"><svg><use href="#p-skip"/></svg></button>
+   </div>
+  </div>
+ </footer>
+ <div id="toast" role="status"></div>
+</main>
+<dialog id="sheet" aria-labelledby="heading"><div class="head"><h2 id="heading"></h2><button id="close" aria-label="关闭"><svg><use href="#p-close"/></svg></button></div>
+<div id="list"></div>
+<article id="notes">
+ <p>同一朵花，人眼看到花色，蜜蜂能辨出另一组纹路。山谷没有换，回声却能让黑暗中的山脊显出轮廓。把这件事放到宇宙里，我们看不见、听不到的地方，还有多少相遇正在发生？</p>
+ <p>这首歌把不同粒子称作“万族”。当两个光点合在同一层薄膜里，随后又散入七个新生的群体，“活着”指向的是相互作用里生生不息的变化。</p>
+ <p>在雾里，万千可能汇成一片浓淡不均的光。那一束却离开最密集的地方，选了极少有光经过的路。如果粒子也能选择自己的去向呢？</p>
+ <p>探测器记录散落的点迹，轨迹显出形状，两边开始回应。硅藻壳上的孔环和星系的旋臂隔着尺度相望，各自在自己的天地里发光。</p>
+ <p>最后，黑白两路从无穷符号中转向同一个交点。笔锋从那里出发，把原子、双螺旋、树、城和会学习的星群写在同一行。仰头是星河，俯身又是一片宇宙。</p>
+ <div class="guide">@@HELP@@</div>
+ <p class="small">所有视觉元素都由网页实时绘制。物理过程与感知色彩采用艺术化表达。@@CREDIT@@</p>
+ <details><summary>原作详释</summary><section>@@ESSAY@@</section></details>
+</article></dialog>
+<audio id="song" preload="auto"></audio>
+<script type="application/octet-stream" id="music">@@AUDIO@@</script>
+<script>
+'use strict';
+const score=@@SCORE@@;
+/*RENDER*/
+/*PLAY*/
+</script></body></html>

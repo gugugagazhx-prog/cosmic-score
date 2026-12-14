@@ -1,0 +1,13 @@
+{
+  "name": "cosmic-score",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A live web performance and reusable lyric-to-motion toolkit",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node src/poem/build.cjs",
+    "check": "node src/poem/build.cjs --check",
+    "test": "node src/poem/build.cjs --check && node src/poem/test.cjs && node src/poem/test.cjs mobile && node src/poem/proof.cjs && node tests/anchors.cjs && node tests/skill.cjs"
+  },
+  "devDependencies": {"@napi-rs/canvas": "0.1.100"}
+}

@@ -1,0 +1,7 @@
+* -text
+*.jpg binary
+*.bin binary
+*.mp3 binary
+index.html -diff
+src/data/energy.b64 -diff
+src/poem/*.json -diff
