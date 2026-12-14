@@ -9,3 +9,26 @@ __pycache__/
 *.local
 *.pem
 *.key
+
+# Local competition records and private supporting documents
+private/
+certificates/
+submissions/
+申报材料/
+参赛材料/
+*证书*
+*获奖证明*
+*报名表*
+*身份证*
+*学生证*
+*联系方式*
+*.zip
+*.7z
+*.rar
+
+# Authentication files
+.ssh/
+*.p12
+*.pfx
+credentials.json
+secrets.json
