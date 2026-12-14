@@ -4,16 +4,18 @@
 
 [Chinese overview](../README.md) · [Offline performance](../index.html) · [Shot list](shots.csv) · [Reusable skill](../skills/compose-web-mv/SKILL.md)
 
+*Cosmic Score* grew out of questions about perception, particles and life that I had been exploring for a long time. Several months before this visual revision, I completed the first interactive web edition. It brought together the song, scenes that unfolded with the lyrics, and six sections of writing about the science behind the work.
+
 > They are alive, and we are among them.
 > We share one universe, yet each of us inhabits a world of our own.
 
-For a long time, I kept coming back to the same flower. A bee and I can look at it and see two different worlds. When we describe the universe, how much are we describing the senses through which we know it?
+My starting point was a flower. A bee and I can look at it and see two different worlds. When we describe the universe, how much are we describing the senses through which we know it?
 
 I wrote *Cosmic Score* to explore that question. In the song, a photon is a wandering poet carrying news from the distant past. An electron is a nomad setting out from its atomic cloud. A muon is a swordsman whose life lasts barely an instant. I imagined what it might mean for each of them to be alive. The words “and we are among them” give humanity a place in that story as one kind of being among many.
 
 That is why I imagined the particle detector as a bridge we can cross in both directions. We learn to read the faint traces particles leave. In turn, those particles enter our lives and help reveal illness deep inside the body. In the final scene, the two ends of the bridge meet and write a single brushstroke together.
 
-I completed the first interactive web edition several months before this visual reworking. It already brought together the song, interactive scenes and six sections of writing about the science and ideas behind the piece. The original Chinese text remains available under “原作详释” in the player.
+The full Chinese text from the first edition remains available under “原作详释” in the player.
 
 ![A shared event observed through different senses](thunder.jpg)
 

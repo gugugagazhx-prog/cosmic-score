@@ -1,15 +1,15 @@
 for(const dir of ['output/分镜','work/poem']) require('fs').mkdirSync(dir,{recursive:true});
 // Each shot is sampled at two points in its action. Rebuild a visual index without a browser.
 const fs=require('fs'),{createCanvas,Path2D}=require('@napi-rs/canvas'),assert=require('node:assert/strict');
-const {lib}=require('./lib.cjs'),gala=false;
-const name=gala?'晚会':'原曲',file='index.html';
+const {lib}=require('./lib.cjs');
+const name='原曲',file='index.html';
 const page=fs.readFileSync(file,'utf8'),score=JSON.parse(page.split('const score=')[1].split(';\n')[0]);
 const w=416,h=234;let cv=createCanvas(w,h);cv.clientWidth=w;cv.clientHeight=h;
 const doc={querySelector:()=>cv,createElement:()=>createCanvas(160,160)};
 const code=lib();assert.ok(page.includes(code));
 const player=new Function('document','Path2D','devicePixelRatio','matchMedia',"'use strict';"+code+';return concert')(doc,Path2D,1,()=>({matches:false}));
 player.view();
-const cuts=player.edit[+gala],size=16,results=[];
+const cuts=player.edit[0],size=16,results=[];
 const sampleTimes=cuts.flatMap(([a,b])=>[a+(b-a)*.28,a+(b-a)*.64]);
 let hw=null;
 if(hw)cv=hw.cv;
@@ -20,7 +20,7 @@ function text(s,x,y,col,font,limit){
 }
 const stamp=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
 const cover=createCanvas(4*346,Math.ceil(cuts.length/4)*195),ov=cover.getContext('2d');
-const chapters=gala?player.abridged:player.entire;
+const chapters=player.entire;
 assert.equal(new Set(chapters.map(q=>q[1])).size,chapters.length);
 const seen=new Map(),hash=data=>require('crypto').createHash('sha256').update(data).digest('hex');
 let minChange=1;
@@ -28,7 +28,7 @@ for(let i=0;i<cuts.length;i++){
  const [a,b,label,id]=cuts[i],t=a+(b-a)*.64;
  assert(b-a<=8 && b-a>0,label+' '+(b-a));
  let clock=performance.now();
- const grab=s=>{if(hw)hw.draw(s);else player.playFrame(s,gala);return ctx.getImageData(0,0,w,h).data};
+ const grab=s=>{if(hw)hw.draw(s);else player.playFrame(s,false);return ctx.getImageData(0,0,w,h).data};
  let e=grab(a+(b-a)*.28),f=grab(t),v=0;
  for(let img of [e,f]){
   let sig=hash(img);assert(!seen.has(sig),label+' duplicates '+seen.get(sig));seen.set(sig,label)
